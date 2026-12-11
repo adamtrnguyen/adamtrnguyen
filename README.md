@@ -15,5 +15,5 @@ Previously undergraduate researcher at Virginia Tech's [ReDS Lab](https://reds-l
 | **Curation-Bench** (EMNLP 2026) | Benchmark testing whether generalist coding agents can automate training-data curation under fixed train/eval harnesses | [Paper](https://arxiv.org/abs/2606.04261) · [Code](https://github.com/feiyang-k/curation-bench) |
 | **Retracing the Past** (EMNLP 2025) | Empirical study showing LLMs emit memorized training data when steered off-distribution | [Paper](https://aclanthology.org/2025.emnlp-main.1789/) |
 | **Secure Code Generation** (Amazon Nova '25) | Iterative synthetic SFT/DPO + AWS p5 / vLLM inference infrastructure for an 8B code model | [Paper](https://www.amazon.science/nova-ai-challenge/proceedings/data-is-all-you-need-almost-iterative-synthetic-instruction-tuning-for-secure-code-generation) |
-| **omni-rag** | Provenance-preserving MCP retrieval server evaluated on 597 mined coding-agent queries (`+0.101 nDCG@10`, `p=0.011`) | [Repo](https://github.com/adamtrnguyen/omni-rag) |
+| **omni-rag** | Provenance-preserving MCP retrieval server evaluated on 597 mined coding-agent queries (`+0.101 nDCG@10`, `p=0.011`) | *Private* |
 | **AMD Hyperloom** *(incoming)* | Multi-agent system auto-optimizing LLM workloads on AMD GPUs | [Upstream](https://github.com/AMD-AGI/Hyperloom) |
