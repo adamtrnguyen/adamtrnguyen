@@ -4,7 +4,7 @@
 
 Previously undergraduate researcher at Virginia Tech's [ReDS Lab](https://reds-lab.github.io/) (Prof. Ruoxi Jia) and Team Research Engineer on Virginia Tech's HokieTokie team in the Amazon Nova AI Challenge. I enjoy building ML/agentic systems and evaluation harnesses with theory from ai measurement science.
 
-[Website](https://adamtrnguyen.github.io) · [Google Scholar](https://scholar.google.com/citations?user=eJs3GUMAAAAJ) · [LinkedIn](https://www.linkedin.com/in/adamtrnguyen) · [Hugging Face](https://huggingface.co/adamtrnguyen) · [X](https://x.com/adamtrnguyen)
+[Website](https://adamtrnguyen.github.io) · [Google Scholar](https://scholar.google.com/citations?user=YHndY6MAAAAJ) · [LinkedIn](https://www.linkedin.com/in/adamtrnguyen) · [Hugging Face](https://huggingface.co/adamtrnguyen) · [X](https://x.com/adamtrnguyen)
 
 ---
 
